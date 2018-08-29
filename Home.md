@@ -20,7 +20,7 @@ The course will meet twice a week from 4:30 until 7:30.  The intention is that a
 The guidelines of Hopkins’ [academic ethics policy](http://portalcontent.johnshopkins.edu/sebin/g/u/Johns%20Hopkins%20Ethics%20Guide.pdf) and [student conduct policy](http://www.students.education.jhu.edu/catalog/policies/conduct/student.html) apply to all activities associated with this course. Additionally, students are subject to the [Computer Science Academic Integrity Code](http://www.cs.jhu.edu/academic-integrity-code/). Students are encouraged to collaborate on all coursework, but are required to turn in work that is solely their own. This means that preparation of assignments must be performed individually. Any questions regarding academic conduct should be directed to the course instructor.
 
 #### Schedule
-TTh 4:30 pm - 7:30 pm, Location: TDB
+TTh 4:30 pm - 7:00 pm, Location: Hodson 311
 
 #### Instructor
 
@@ -32,4 +32,4 @@ Randal Burns, randal(at)jhu.edu, http://www.cs.jhu.edu/~randal/
 ### Midterm Exam: Unlikely
 
 ### Final Exam: **TBA**
--fall18 wiki!
+
