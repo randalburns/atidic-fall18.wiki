@@ -1,0 +1,57 @@
+## Install Gigantum on your Laptop
+  * Following instructions at [https://gigantum.com/download]
+
+## Build an AWS GPU accelerated Linux machine
+
+### For TensorFlow (on a p2.xlarge instance with a K80 GPU).
+  * Launch an AWS instance using Ubuntu 16.04 LTS
+    * You will want to increase the default storage.  I used 64GB.
+  * Install CUDA, docker, nvidia-docker
+```
+sudo apt udpate
+sudo apt install build-essential
+sudo apt-get upgrade -y linux-aws
+sudo apt install awscli
+sudo apt-get install -y gcc make linux-headers-$(uname -r)
+
+# reboot
+
+# get cuda -- this is 9.0
+wget https://developer.nvidia.com/compute/cuda/9.0/Prod/local_installers/cuda_9.0.176_384.81_linux-run
+chmod +x ./cuda_9.0.176_384.81_linux-run
+sudo ./cuda_9.0.176_384.81_linux-run
+
+# check to make sure that the driver works
+nvidia-smi
+
+# get docker
+curl -fsSL get.docker.com -o get-docker.sh
+sudo sh get-docker.sh
+sudo usermod -aG docker ubuntu
+
+# get docker-nvidia
+curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | \
+sudo apt-key add -
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | \
+sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+sudo apt-get update
+sudo apt-get install nvidia-docker2
+
+# logout and login to reset groups
+# make sure that nvidia-docker works
+sudo pkill -SIGHUP dockerd
+docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi
+```
+
+* Install python 3.6.5 and gigantum
+```
+sudo add-apt-repository ppa:jonathonf/python-3.6
+sudo apt-get update
+sudo apt-get install python3.6 python3.6-dev python3.6-venv
+python3.6 -m venv ~/venvs/gigantum
+source ~/venvs/gigantum/bin/activate
+pip install -U pip
+pip install gigantum
+```
+
