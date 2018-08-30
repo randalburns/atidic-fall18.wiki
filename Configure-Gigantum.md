@@ -1,5 +1,5 @@
 ## Install Gigantum on your Laptop
-  * Following instructions at [https://gigantum.com/download]
+  * Following instructions at https://gigantum.com/download
 
 ## Build an AWS GPU accelerated Linux machine
 
@@ -53,5 +53,9 @@ python3.6 -m venv ~/venvs/gigantum
 source ~/venvs/gigantum/bin/activate
 pip install -U pip
 pip install gigantum
+```
+
+* Update the gigantum package to use GPU enabled docker images
+```
 ```
 
