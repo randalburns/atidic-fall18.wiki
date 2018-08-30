@@ -1,3 +1,4 @@
+## Advanced Topics in Data-Intensive Computing
 ## (EN 600.624 and 601.723) Computer Science, Johns Hopkins University 
 
 ### [Course Schedule](https://github.com/randalburns/atidic-fall18/wiki/Course-Schedule,-Reading-and-Assignments)
