@@ -57,5 +57,21 @@ pip install gigantum
 
 * Update the gigantum package to use GPU enabled docker images
 ```
+wget https://raw.githubusercontent.com/randalburns/atidic-fall18/master/gpu-edge-update.sh
+chmod +x gpu-edge-update.sh
+./gpu-edge-update.sh
+# start the edge version
+gigantum start -e
 ```
 
+* Create an ssh tunnel to access the Gigantum app from a local browser.  Run this from laptop
+```
+ssh -i ~/.ssh/XXX.pem -L 10000:ec2-52-15-155-150.us-east-2.compute.amazonaws.com:10000 ubuntu@ec2-52-15-155-150.us-east-2.compute.amazonaws.com
+```
+
+*  Open browser to `localhost:10000` login and verify GPU is enabled.
+  * Create project
+  * Select GPU Ubuntu 16.04 base
+  * Wait for build to complete
+  * Launch jupyter (Start->Run->Open Jupyter)
+  * In Jupyter, in a terminal, run the command `nvidia-smi`
