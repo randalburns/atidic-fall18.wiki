@@ -5,7 +5,7 @@
 
 ### [[Reading List]]
 
-### [Piazza](https://piazza.com/class/j6zkepwkfrt4k8)
+### [Piazza](https://piazza.com/class/jlfasxsh6gf493)
 
 ### Course Description
 The advent of cloud computing has lead to an explosion of storage system and data analysis software, including NoSQL databases, bulk-synchronous processing, graph computing engines, and stream processing. This course will explore scale-out software architectures for data-processing tasks. It will examine the algorithms and data-structures that underlie scalable systems and look at how hardware and networking trends influence the design and deployment of cloud computing. _Prerequisite_: EN.600.320/420 or permission of instructor. [Systems]
