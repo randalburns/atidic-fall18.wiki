@@ -3,7 +3,7 @@
 
 ## Build an AWS GPU accelerated Linux machine
 
-### For TensorFlow (on a p2.xlarge instance with a K80 GPU).
+### For CUDA 9.0 Ubuntu 16.04 (TensorFlow) on a p2.xlarge instance with a K80 GPU.
 
   * Launch an AWS instance using Ubuntu 16.04 LTS
     * You will want to increase the default storage.  I used 64GB.
@@ -90,7 +90,7 @@ chmod +x ./cuda_9.2.148_396.37_linux
 sudo ./cuda_9.2.148_396.37_linux
 ```
 
-# python3 in system
+* python3 in system
 ```sudo apt install python3-dev python3-venv```
 
 * Open browser to `localhost:10000` login and verify GPU is enabled.
