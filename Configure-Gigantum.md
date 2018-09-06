@@ -75,3 +75,16 @@ ssh -i ~/.ssh/XXX.pem -L 10000:ec2-52-15-155-150.us-east-2.compute.amazonaws.com
   * Wait for build to complete
   * Launch jupyter (Start->Run->Open Jupyter)
   * In Jupyter, in a terminal, run the command `nvidia-smi`
+
+
+#### 18.04
+
+# Different CUDA driver.
+
+
+wget https://developer.nvidia.com/compute/cuda/9.2/Prod2/local_installers/cuda_9.2.148_396.37_linux
+chmod +x ./cuda_9.2.148_396.37_linux
+sudo ./cuda_9.2.148_396.37_linux
+
+# python3 in system
+sudo apt install python3-dev python3-venv
