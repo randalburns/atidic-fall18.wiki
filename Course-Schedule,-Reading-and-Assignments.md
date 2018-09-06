@@ -8,3 +8,13 @@
   * _Reading_: 
       * [Hinton _et al._, ImageNet Classification with Deep Convolutional Neural Networks, NIPS 2012.](http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks)
   * _Project 1_ [[Deep Learning on GPUs]]
+
+### (11 September 2018) Roofline
+  * _Reading_: 
+      * [Williams _et al_. Roofline: An Insightful Visual Performance Model for Floating-Point Programs and Multicore Architectures, CACM](http://escholarship.org/uc/item/5tz795vq)
+      * [Lorenze _et al._ Using an extended Roofline Model to understand
+data and thread affinities on NUMA systems, Annals for GPU and Mutlicore Programming, 1(1), 2014.](https://dialnet.unirioja.es/descarga/articulo/4744516.pdf)
+
+### (13 September 2018) Roofline
+  * _Reading_: 
+    * [Jouppi _et al_. In-Datacenter Performance Analysis of a Tensor Processing Unit. ISCA, 2017.](https://arxiv.org/ftp/arxiv/papers/1704/1704.04760.pdf)
