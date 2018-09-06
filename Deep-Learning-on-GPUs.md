@@ -25,6 +25,7 @@ The outcome of the project will be a 10-15 minute presentation that presents the
 If possible, I would like you to turn in your project as Jupyter notebooks implemented in Gigantum so that I can inspect and review the actual code.  Your writeup and presentation would then be a notebook that mixes markdown and code. I am happy to help people install Jupyter and Gigantum on their laptops and on AWS instances.
 
 This applies only to project implemented in Python. Neither technology is mandatory.
+
 I have build instructions on how to run Jupyter in Gigantum on AWS instances.  [[Configure Gigantum]]
 
 ### Resources
