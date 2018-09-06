@@ -10,11 +10,11 @@
   * _Project 1_ [[Deep Learning on GPUs]]
 
 ### (11 September 2018) Roofline
-  * _Reading_: 
+  * _Reading_: We will discuss the first paper.  The second can be read more casually and for reference.
       * [Williams _et al_. Roofline: An Insightful Visual Performance Model for Floating-Point Programs and Multicore Architectures, CACM](http://escholarship.org/uc/item/5tz795vq)
-      * [Lorenze _et al._ Using an extended Roofline Model to understand
+      * [Lorenzo _et al._ Using an extended Roofline Model to understand
 data and thread affinities on NUMA systems, Annals for GPU and Mutlicore Programming, 1(1), 2014.](https://dialnet.unirioja.es/descarga/articulo/4744516.pdf)
 
-### (13 September 2018) Roofline
-  * _Reading_: 
+### (13 September 2018) Tensor Processing Unit
+  * _Reading_: Amazing. Please spend some extra time looking at the history of RISC/CISC processors and be prepared to discuss how a return to a CISC approach is reasonable for a TPU.
     * [Jouppi _et al_. In-Datacenter Performance Analysis of a Tensor Processing Unit. ISCA, 2017.](https://arxiv.org/ftp/arxiv/papers/1704/1704.04760.pdf)
