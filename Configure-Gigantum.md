@@ -4,6 +4,7 @@
 ## Build an AWS GPU accelerated Linux machine
 
 ### For TensorFlow (on a p2.xlarge instance with a K80 GPU).
+
   * Launch an AWS instance using Ubuntu 16.04 LTS
     * You will want to increase the default storage.  I used 64GB.
   * Install CUDA, docker, nvidia-docker
@@ -77,14 +78,24 @@ ssh -i ~/.ssh/XXX.pem -L 10000:ec2-52-15-155-150.us-east-2.compute.amazonaws.com
   * In Jupyter, in a terminal, run the command `nvidia-smi`
 
 
-#### 18.04
+### For CUDA 9.2 on Ubuntu 18.04 (on a p2.xlarge instance with a K80 GPU).
 
-# Different CUDA driver.
+Most the same, except
 
+* Different CUDA driver.
 
+```
 wget https://developer.nvidia.com/compute/cuda/9.2/Prod2/local_installers/cuda_9.2.148_396.37_linux
 chmod +x ./cuda_9.2.148_396.37_linux
 sudo ./cuda_9.2.148_396.37_linux
+```
 
 # python3 in system
-sudo apt install python3-dev python3-venv
+```sudo apt install python3-dev python3-venv```
+
+* Open browser to `localhost:10000` login and verify GPU is enabled.
+  * Create project
+  * Select GPU Ubuntu 18.04 base
+  * Wait for build to complete
+  * Launch jupyter (Start->Run->Open Jupyter)
+  * In Jupyter, in a terminal, run the command `nvidia-smi`
