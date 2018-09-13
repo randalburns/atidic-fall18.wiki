@@ -18,3 +18,10 @@ data and thread affinities on NUMA systems, Annals for GPU and Mutlicore Program
 ### (13 September 2018) Tensor Processing Unit
   * _Reading_: Amazing. Please spend some extra time looking at the history of RISC/CISC processors and be prepared to discuss how a return to a CISC approach is reasonable for a TPU.
     * [Jouppi _et al_. In-Datacenter Performance Analysis of a Tensor Processing Unit. ISCA, 2017.](https://arxiv.org/ftp/arxiv/papers/1704/1704.04760.pdf)
+
+### (18 September 2018) EIE
+  * _Reading_: We will discuss the first paper.  The second can be read more casually and for reference.
+      * [S. Han _et al._ EIE: Efficient Inference Engine on Compressed Deep Neural Network, ISCA, 2016.](https://arxiv.org/pdf/1602.01528.pdf)
+      * [S. Han _et al._ Learning both weights and connections for efficient neural networks. NIPS, 2015.](https://arxiv.org/abs/1506.02626)
+
+### (20 September 2018) Presentations
