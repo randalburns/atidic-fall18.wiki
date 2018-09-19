@@ -24,4 +24,11 @@ data and thread affinities on NUMA systems, Annals for GPU and Mutlicore Program
       * [S. Han _et al._ EIE: Efficient Inference Engine on Compressed Deep Neural Network, ISCA, 2016.](https://arxiv.org/pdf/1602.01528.pdf)
       * [S. Han _et al._ Learning both weights and connections for efficient neural networks. NIPS, 2015.](https://arxiv.org/abs/1506.02626)
 
-### (20 September 2018) Presentations
+### (20 September 2018) NN+LSH
+  * _Reading_:
+    * R Spring and A. Shrivastava. Scalable and Sustainable Deep Learning
+via Randomized Hashing. KDD, 2016](https://arxiv.org/abs/1602.08194)
+  * _Background Reading_: not for discussion, but for context
+      * [Sections 3.3. and 3.4. Leskovec, Rajaraman, and Ullman, Mining of Massive Datasets, Cambridge Unviersity Press, 2014.](http://infolab.stanford.edu/~ullman/mmds/ch3a.pdf)
+
+### (25 September 2018) Presentations
