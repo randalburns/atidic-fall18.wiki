@@ -26,8 +26,7 @@ data and thread affinities on NUMA systems, Annals for GPU and Mutlicore Program
 
 ### (20 September 2018) NN+LSH
   * _Reading_:
-    * R Spring and A. Shrivastava. Scalable and Sustainable Deep Learning
-via Randomized Hashing. KDD, 2016](https://arxiv.org/abs/1602.08194)
+    * [R Spring and A. Shrivastava. Scalable and Sustainable Deep Learning via Randomized Hashing. KDD, 2016](https://arxiv.org/abs/1602.08194)
   * _Background Reading_: not for discussion, but for context
       * [Sections 3.3. and 3.4. Leskovec, Rajaraman, and Ullman, Mining of Massive Datasets, Cambridge Unviersity Press, 2014.](http://infolab.stanford.edu/~ullman/mmds/ch3a.pdf)
 
