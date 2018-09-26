@@ -31,3 +31,8 @@ data and thread affinities on NUMA systems, Annals for GPU and Mutlicore Program
       * [Sections 3.3. and 3.4. Leskovec, Rajaraman, and Ullman, Mining of Massive Datasets, Cambridge Unviersity Press, 2014.](http://infolab.stanford.edu/~ullman/mmds/ch3a.pdf)
 
 ### (25 September 2018) Presentations
+
+### (27 September 2017) Getting Big. HogWild!
+  * _Reading_: 
+      * [F. Niu et al. Hogwild!: A Lock-Free Approach to Parallelizing Stochastic
+Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-free-approach-to-parallelizing-stochastic-gradient-descent.pdf)
