@@ -19,6 +19,7 @@ Some target architectures might include:
 * [Endive](https://www.endivesoftware.com/machine-learning-services)
 * [Hive](https://thehive.ai/)
 * [BigML](https://bigml.com/)
+
 OK, I ran out of linking gas in the middle. There's a bunch of products and I'm not sure what's real and what's noise.  Check out this [list](https://www.quora.com/What-are-the-best-machine-learning-as-a-service-MLaaS-companies-and-startups), which is over a year old.
 
 Your choice of platform will be dictated by your interest.  I expect that the startups will more likely be doing interesting/questionable things with existing technologies and that the big players will be making a clear margin by hosting their existing services as a technology.  I think that looking at the quality of the service is as interesting.
