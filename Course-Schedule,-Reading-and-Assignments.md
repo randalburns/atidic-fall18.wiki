@@ -41,6 +41,7 @@ Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-
   * _Reading_: 
     * [Chen _et al_. MXNet: A Flexible and Efficient Machine Learning
 Library for Heterogeneous Distributed Systems. arXiv:1512.01274v1, 3 Dec 2015](https://arxiv.org/pdf/1512.01274.pdf)
+  * _Project 2_ [[Reverse Engineering MLaaS]]
 
 ### (3 October 2018) 
   * _Reading_: 
