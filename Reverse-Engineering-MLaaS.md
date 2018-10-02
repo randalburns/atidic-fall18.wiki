@@ -6,7 +6,12 @@ Things that we might be interested in include:
 * Hardware that the service uses
 * Relative cost/performance tradeoffs compared to provisioning your own instances
 
-This list is certainly not comprehensive.  In many cases, some of these tasks will be trivial, e.g. in the documentation.  Feel free to dig into the problem and create your own definition of reverse engineering.
+This list is certainly not comprehensive.  In many cases, some of these tasks will be trivial, e.g. in the documentation.  Feel free to dig into the problem and create your own definition of reverse engineering.  I expect these projects to be technically ambitious, be hackers.  I also expect these projects to be high risk.  Take chances, fail, but fail with evidence that you tried hard and failed.
 
 Some target architectures might include:
 * [Amazon Machine Learning](https://aws.amazon.com/aml/)
+* [Azure Machine Learning Studio](https://azure.microsoft.com/en-us/services/machine-learning-studio/)
+* [Google ML Engine](https://cloud.google.com/ml-engine/docs/technical-overview)
+* [Valohai](https://valohai.com/)
+
+There's a bunch of products and I'm not sure what's real and what's noise.  Check out this list [https://www.quora.com/What-are-the-best-machine-learning-as-a-service-MLaaS-companies-and-startups], which is over a year old 
