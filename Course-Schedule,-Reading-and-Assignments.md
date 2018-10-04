@@ -37,12 +37,19 @@ data and thread affinities on NUMA systems, Annals for GPU and Mutlicore Program
       * [F. Niu et al. Hogwild!: A Lock-Free Approach to Parallelizing Stochastic
 Gradient Descent. NIPS, 2011.](https://papers.nips.cc/paper/4390-hogwild-a-lock-free-approach-to-parallelizing-stochastic-gradient-descent.pdf)
 
-### (1 October 2018) 
+### (2 October 2018) 
   * _Reading_: 
     * [Chen _et al_. MXNet: A Flexible and Efficient Machine Learning
 Library for Heterogeneous Distributed Systems. arXiv:1512.01274v1, 3 Dec 2015](https://arxiv.org/pdf/1512.01274.pdf)
   * _Project 2_ [[Reverse Engineering MLaaS]]
 
-### (3 October 2018) 
+### (4 October 2018) 
   * _Reading_: 
     * [M. Li et al. Scaling Distributed Machine Learning with the Parameter Server. OSDI, 2014.](https://www.cs.cmu.edu/~muli/file/parameter_server_osdi14.pdf)
+
+### (9 October 2018) Work Day
+  * No paper.  Gather as teams.
+
+### (11 October 2018) Project 2 Presentations
+  * __NOTE__ Class is in _Remsen 101_ . We have been moved by the trustees.
+
