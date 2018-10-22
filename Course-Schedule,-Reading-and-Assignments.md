@@ -60,7 +60,7 @@ Library for Heterogeneous Distributed Systems. arXiv:1512.01274v1, 3 Dec 2015](h
 Let's read this paper quite carefully. This is a new concept spacing so you will have to do some background reading on topics like bagging, gradient boosting and CART to really understand this paper.  This is the first section about looking at the computational properties of trees.  Keep an eye on parallelism as you read this paper.
 * [T. Chen and C. Guestrin. XGBoost: A Scalable Tree Boosting System. KDD 2016.](https://arxiv.org/pdf/1603.02754.pdf)
 
-### (18 October 2018) Forests II
+### (23 October 2018) Forests II
 * [Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma, Qiwei Ye, and Tie-Yan Liu. "LightGBM: A Highly Efficient Gradient Boosting Decision Tree". In Advances in Neural Information Processing Systems (NIPS), pp. 3149-3157. 2017.](https://papers.nips.cc/paper/6907-lightgbm-a-highly-efficient-gradient-boosting-decision-tree)
 
 
