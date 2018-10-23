@@ -65,3 +65,9 @@ Let's read this paper quite carefully. This is a new concept spacing so you will
   * [Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong Ma, Qiwei Ye, and Tie-Yan Liu. "LightGBM: A Highly Efficient Gradient Boosting Decision Tree". In Advances in Neural Information Processing Systems (NIPS), pp. 3149-3157. 2017.](https://papers.nips.cc/paper/6907-lightgbm-a-highly-efficient-gradient-boosting-decision-tree)
 * _Final Project_:  [[One Page Summary]] due Friday 26 October 2018.  Submit by email to Randal.
 
+
+### (25 October 2018) Tree-based approaches to NN
+This paper relates to both readings on random forest (for comparable techniques) and LSH (for nearest neighbors).  
+* _Reading_:
+    * [M. Muja and D. Lowe. Scalable Nearest Neighbor Algorithms for High Dimensional Data.  IEEE Trans. PAMI. 36(11), 2014.](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6809191)
+
