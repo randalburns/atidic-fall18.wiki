@@ -75,11 +75,8 @@ This paper relates to both readings on random forest (for comparable techniques)
 ### (30 October 2018) Graph approaches to NN (and benchmarking)
 Please read both papers.  Benchmarking first.  The _Smal)l World Graphs_ paper is the current leader on the benchmarking site.
 * _Reading_:
-    * [M. Muja and D. Lowe. Scalable Nearest Neighbor Algorithms for High Dimensional Data.  IEEE Trans. PAMI. 36(11), 2014.](### (25 October 2018) Tree-based approaches to NN
-This paper relates to both readings on random forest (for comparable techniques) and LSH (for nearest neighbors).  
-* _Reading_:
     * [M. Aumiller, E. Bernhardsson, and A. Faithfull. ANN-Benchmarks: A Benchmarking Tool
 for Approximate Nearest Neighbor Algorithms.  SISAP, 2017.](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6809191)
-  * [Y. A. Malkov and D. A. Yashunin. Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs. 	arXiv:1603.09320 [cs.DS]](https://arxiv.org/abs/1603.09320)
+  * [Y. A. Malkov and D. A. Yashunin. Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs. arXiv:1603.09320 [cs.DS]](https://arxiv.org/abs/1603.09320)
 
 
