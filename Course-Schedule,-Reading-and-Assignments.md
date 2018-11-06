@@ -79,4 +79,8 @@ Please read both papers.  Benchmarking first.  The _Smal)l World Graphs_ paper i
 for Approximate Nearest Neighbor Algorithms.  SISAP, 2017.](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6809191)
   * [Y. A. Malkov and D. A. Yashunin. Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs. arXiv:1603.09320 [cs.DS]](https://arxiv.org/abs/1603.09320)
 
+### (6 November 2018) PANENE (by Seth)
+* _Reading_:
+    * [J. Jo, J. Seo, and J. D. Fekete. PANENE: A Progressive Algorithm for Indexing and Querying Approximate k-Nearest Neighbors. IEEE TVCG 2015.](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8462793&tag=1)
+
 
