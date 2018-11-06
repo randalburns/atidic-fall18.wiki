@@ -84,5 +84,5 @@ for Approximate Nearest Neighbor Algorithms.  SISAP, 2017.](http://ieeexplore.ie
     * [J. Jo, J. Seo, and J. D. Fekete. PANENE: A Progressive Algorithm for Indexing and Querying Approximate k-Nearest Neighbors. IEEE TVCG 2015.](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8462793&tag=1)
 
 ### (8 November 2018) Dense Linear Algebra
-* _Reading_: CUBlAS. Let's get down in the weeds with Linear Algebra.
+* _Reading_: CUBLAS. Let's get down in the weeds with Linear Algebra.
   * [Dongarra et al. Accelerating Numerical Dense Linear Algebra Calculations with GPUs.   Chapter of Numerical Computations with GPUs. Springer, Cham. 2014](https://link.springer.com/chapter/10.1007/978-3-319-06548-9_1)
