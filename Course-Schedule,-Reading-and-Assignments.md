@@ -86,3 +86,19 @@ for Approximate Nearest Neighbor Algorithms.  SISAP, 2017.](http://ieeexplore.ie
 ### (8 November 2018) Dense Linear Algebra
 * _Reading_: CUBLAS. Let's get down in the weeds with Linear Algebra.
   * [Dongarra et al. Accelerating Numerical Dense Linear Algebra Calculations with GPUs.   Chapter of Numerical Computations with GPUs. Springer, Cham. 2014](https://link.springer.com/chapter/10.1007/978-3-319-06548-9_1)
+
+### (13 November 2018) Sparse Linear Algebra
+* _Reading_: 
+  * [A. Buluc and J. R. Gilbert. 
+Parallel Sparse Matrix-Matrix Multiplication and Indexing: Implementation and Experiments. SIAM J. Sci. Comput., 34(4), 170 - 191, 2012](https://arxiv.org/abs/1109.3739)
+
+### (15 November 2018) Project Pitches
+* _Talks_: Prepare a 1 (or 2 slide) presentation that will last 4 minutes that expresses:
+  * What research question does your project attempt to answer?
+  * What experiment are you going to run to answer that question?
+  * What is the expected outcome of the experiment?
+  * What conclusion are you going to draw?
+* Please add your slide(s) to https://docs.google.com/presentation/d/1TP2HhkKFaaWST4XTPgs1LmNm56qUm-EmSKEwH-692iE/edit?usp=sharing
+  * Include a title slide (example provided)
+  * Append your slides to the end of the deck (we will go in order, don't cut in line)
+  * If you want to present in PPT/Keynote/Markdown or don't feel like Google slides is suitable, you can present from your own laptop. 
