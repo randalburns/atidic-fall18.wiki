@@ -92,7 +92,7 @@ for Approximate Nearest Neighbor Algorithms.  SISAP, 2017.](http://ieeexplore.ie
   * [A. Buluc and J. R. Gilbert. 
 Parallel Sparse Matrix-Matrix Multiplication and Indexing: Implementation and Experiments. SIAM J. Sci. Comput., 34(4), 170 - 191, 2012](https://arxiv.org/abs/1109.3739)
 
-### (15 November 2018) Project Pitches
+### (15 November 2018) Project Pitches . (__Delayed indefinitely__) 
 * _Talks_: Prepare a 1 (or 2 slide) presentation that will last 4 minutes that expresses:
   * What research question does your project attempt to answer?
   * What experiment are you going to run to answer that question?
@@ -102,3 +102,9 @@ Parallel Sparse Matrix-Matrix Multiplication and Indexing: Implementation and Ex
   * Include a title slide (example provided)
   * Append your slides to the end of the deck (we will go in order, don't cut in line)
   * If you want to present in PPT/Keynote/Markdown or don't feel like Google slides is suitable, you can present from your own laptop. 
+
+
+### (27 and 29 November) Clustering Week
+Randal is at a conference and out this week.  I'll need two volunteers to lead discussions on the following topics and papers.
+  * Tues: KMeans++: [B. Bahmani et al. Scalable K-Means++.  VLDB 2012.](http://theory.stanford.edu/~sergei/papers/vldb12-kmpar.pdf)
+  * Thurs: Spectral Clustering: [W. Y. Chen et al. Parallel Spectral Clustering in Distributed Systems. IEEE Trans PAMI, 33(3), 2011.](http://ieeexplore.ieee.org/abstract/document/5444877/)
